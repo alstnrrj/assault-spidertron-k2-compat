@@ -1,0 +1,16 @@
+{
+  "name": "assault-spidertron-k2-compat",
+  "version": "1.1.0",
+  "title": "Assault Spidertron K2 Compat",
+  "author": "alstnrrj12",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1",
+    "assault_spidertron_V2",
+    "? Krastorio2-spaced-out",
+    "? Krastorio2",
+    "? xy-k2so-enhancements-nulls-fork",
+    "(?) Krastorio2-spaced-out-tweaks"
+  ],
+  "description": "Adjusts the Assault Spidertron for Krastorio 2: Accepted equipment, fuel, recipe, research, equipment grid size and weapons."
+}

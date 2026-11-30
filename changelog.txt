@@ -1,0 +1,25 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.1.0
+  Features:
+    - Added a "Larger equipment grid" startup setting (on by default): increases the Assault Spidertron's equipment grid size to 10x9.
+  Changes:
+    - The "Weapon changes" setting now also strengthens the mortar, rocket launcher and flamethrower.
+    - The "Recipe and research changes" setting now also increases the research cost.
+  Balancing:
+    - Reduced the Assault impulse rifle's fire rate and damage.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.4
+  Locale:
+    - 한글 번역 수정
+---------------------------------------------------------------------------------------------------
+Version: 1.0.3
+  Bugfixes:
+    - Fixed the Assault impulse rifle's laser firing from the wrong position.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.2
+  Features:
+    - Added a "Weapon changes" startup setting (on by default):
+      - The cannon is replaced with the new Assault impulse rifle (uses impulse rifle ammo).
+      - The machine gun is replaced with the new Assault heavy machine gun (uses anti-materiel rifle magazines).
+  Changes:
+    - The Assault rocket launcher now uses the same ammo types as the Spidertron rocket launcher (mods that add ammo types to it now also apply).
